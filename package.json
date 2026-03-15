@@ -5,6 +5,6 @@
     "node": "20.x"
   },
   "scripts": {
-    "heroku-postbuild": "npm install --prefix frontend && npm run build --prefix frontend"
+    "heroku-postbuild": "npm install --include=dev --prefix frontend && npm run build --prefix frontend"
   }
 }

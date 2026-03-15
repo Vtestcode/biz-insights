@@ -161,7 +161,7 @@ git push heroku master
 The root `package.json` includes a `heroku-postbuild` script that runs:
 
 ```bash
-npm install --prefix frontend && npm run build --prefix frontend
+npm install --include=dev --prefix frontend && npm run build --prefix frontend
 ```
 
 That produces `frontend/dist`, which FastAPI serves in production.
