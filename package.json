@@ -1,0 +1,10 @@
+{
+  "name": "biz-insights-heroku-build",
+  "private": true,
+  "engines": {
+    "node": "20.x"
+  },
+  "scripts": {
+    "heroku-postbuild": "npm install --prefix frontend && npm run build --prefix frontend"
+  }
+}
